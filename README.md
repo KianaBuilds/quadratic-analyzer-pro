@@ -19,13 +19,12 @@ A Python desktop application for solving and analyzing quadratic equations.
 * Tkinter
 * NumPy
 * Matplotlib
-Author: Kiana Karami
-GitHub: https://github.com/kiana-builds
   
 
 ## Project Evolution
 
 * Version 1.0: Simple Quadratic Solver
 * Version 2.0: Quadratic Analyzer Pro
-20:00
-
+  
+Author: Kiana Karami
+GitHub: https://github.com/kiana-builds
