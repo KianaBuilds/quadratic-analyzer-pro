@@ -27,4 +27,4 @@ A Python desktop application for solving and analyzing quadratic equations.
 * Version 2.0: Quadratic Analyzer Pro
   
 Author: Kiana Karami
-GitHub: https://github.com/kiana-builds
+GitHub: https://github.com/KianaBuilds
